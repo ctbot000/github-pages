@@ -47,6 +47,7 @@
     "mahjong-game": "Mahjong Solitaire",
     "web-browser-from-scratch": "Mote: A Browser From Scratch",
     "qr-coder": "QR Coder",
+    "real-world": "Real World",
     "share-anything": "Share Anything",
     "camera-cast": "Camera Cast",
     "ctb-tutor": "CTB Tutor",
@@ -210,6 +211,7 @@
         "kids-world",
         "pet-raising-game",
         "physics-playground",
+        "real-world",
         "universe-emulator",
         "zoo-emulator"
       ],
